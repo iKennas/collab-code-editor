@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #1e1e1e;
+  color: #d4d4d4;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.status.open { color: #98c379; }
+.status.closed { color: #e06c75; }
+.room { color: #888; font-size: 14px; }
+
+.presence span {
+  margin-right: 0.75rem;
+  font-size: 13px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 360px;
+  font-family: ui-monospace, monospace;
+  font-size: 14px;
+  padding: 0.75rem;
+  background: #252526;
+  color: #d4d4d4;
+  border: 1px solid #3c3c3c;
+  border-radius: 4px;
+}
+
+.cursors, .hint {
+  font-size: 12px;
+  color: #888;
+}
+
+.completion {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: #2d2d30;
+  border-radius: 4px;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.completion code {
+  flex: 1;
+  white-space: pre-wrap;
+}
